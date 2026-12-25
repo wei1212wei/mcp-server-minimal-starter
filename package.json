@@ -1,0 +1,14 @@
+{
+  "name": "mcp-server-minimal-starter",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 18+ Model Context Protocol (MCP) stdio server starter with built-in tools and end-to-end JSON-RPC tests.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/server.test.mjs"
+  }
+}
