@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "localfirst-utils": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/mcp-server-minimal-starter/src/server.mjs"]
+    }
+  }
+}
