@@ -1,2 +1,77 @@
-# mcp-server-minimal-starter
-Zero-dependency Node.js 18+ Model Context Protocol (MCP) stdio server starter with built-in redact_secrets &amp; estimate_tokens tools, end-to-end JSON-RPC tests, and Claude/Cursor mcp.json configs (MIT).
+# Zero-Dependency MCP Server Minimal Starter (Node.js 18+, MIT)
+
+A working, production-clean **Model Context Protocol (MCP)** stdio server written in pure Node.js (`0` runtime dependencies, `0` build steps, `0` `npm install` needed) — plus a real end-to-end child-process stdio test suite and copy-paste configs for **Claude Code**, **Claude Desktop**, and **Cursor**.
+
+- **Design Custom Tool Schemas Visually (100% Browser-Local):** [MCP Tool JSON Schema Builder & Config Linter](https://wei1212wei.github.io/mcp-schema-builder/)
+- **Companion AI Coding Starter Kit:** [claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit)
+- **All 27 Free Zero-Backend Dev Tools:** https://wei1212wei.github.io/
+
+---
+
+## Why This Starter Exists (The 3 MCP Gotchas It Fixes Out of the Box)
+
+1. **Never corrupt `stdout` JSON-RPC framing:** Every diagnostic log goes strictly to `stderr` (`console.error`), keeping `stdout` 100% clean newline-delimited JSON-RPC 2.0.
+2. **Zero `npx` / Windows path headaches:** Runs directly via `node /absolute/path/to/src/server.mjs` with zero external packages to download or fail behind proxies.
+3. **Structured tool errors instead of crashes:** Invalid arguments return MCP `isError: true` payloads cleanly so the host client (Claude / Cursor) recovers automatically.
+
+---
+
+## Built-In Working Tools Included
+
+| Tool Name | What it does |
+| :--- | :--- |
+| `redact_secrets` | Strips API keys, GitHub tokens, AWS keys, JWTs, Bearer headers, and DB credential URLs locally in RAM before sharing logs |
+| `estimate_tokens` | Estimates token counts across English, source code, and CJK text plus context-window utilization percentage |
+
+---
+
+## 30-Second Quickstart & Verification
+
+```bash
+# 1. Clone (no npm install required!)
+git clone https://github.com/wei1212wei/mcp-server-minimal-starter.git
+cd mcp-server-minimal-starter
+
+# 2. Run the real end-to-end stdio JSON-RPC integration tests (Node 18+)
+node --test
+
+# 3. Point Claude Code (.mcp.json) or Cursor (.cursor/mcp.json) at src/server.mjs:
+```
+
+```json
+{
+  "mcpServers": {
+    "localfirst-utils": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/mcp-server-minimal-starter/src/server.mjs"]
+    }
+  }
+}
+```
+
+See `examples/claude-code.mcp.json` and `examples/cursor.mcp.json` for ready-to-copy templates, or lint your own config locally with our free [MCP Config Linter](https://wei1212wei.github.io/mcp-schema-builder/).
+
+---
+
+## Free Companion Browser Tools (100% Client-Side, MIT)
+
+- [MCP Tool JSON Schema Builder & Config Linter](https://wei1212wei.github.io/mcp-schema-builder/)
+- [Claude Code Hooks & Permissions Studio](https://wei1212wei.github.io/claude-hooks-builder/)
+- [Agent SKILL.md & Cursor .mdc Studio + Linter](https://wei1212wei.github.io/ai-skill-builder/)
+- [Log & Prompt Secret Redactor + .env.example Generator](https://wei1212wei.github.io/env-secret-redactor/)
+- [Repo2Prompt Local Codebase Packer](https://wei1212wei.github.io/repo-to-prompt-local/)
+- [LLM Token Counter & 2026 API Cost Calculator](https://wei1212wei.github.io/llm-token-cost-calculator/)
+
+---
+
+## Want 50 Production AI Coding Prompts + 10 Concise Stack Rules?
+
+Pair your MCP workflow with our **[2026 AI Coding Agent Playbook & 50-Prompt Vault](https://weiwave3.gumroad.com/l/ai-coding-vault/LAUNCH25)** (**$3.75 one-time** — 25% off $5 with code `LAUNCH25`):
+- 10 lean (`<35`-line) stack-specific `AGENTS.md` / `CLAUDE.md` templates
+- 50 copy-paste engineering prompts (Markdown + PromptSlash JSON)
+- Standalone zero-dependency Node CLI log secret redactor
+
+*(Free `$0+` Starter Pack also available at https://weiwave3.gumroad.com/l/dpxrvc)*
+
+## License
+MIT
