@@ -1,12 +1,14 @@
 # Zero-Dependency MCP Server Minimal Starter (Node.js 18+, MIT)
 
 [![CI](https://github.com/wei1212wei/mcp-server-minimal-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/wei1212wei/mcp-server-minimal-starter/actions/workflows/ci.yml)
+[![localfirst-utils MCP server](https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter/badges/score.svg)](https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter)
 
 A working, production-clean **Model Context Protocol (MCP)** stdio server written in pure Node.js (`0` runtime dependencies, `0` build steps, `0` `npm install` needed) — plus a real end-to-end child-process stdio test suite and copy-paste configs for **Claude Code**, **Claude Desktop**, and **Cursor**.
 
+- **Glama MCP Directory Listing:** [localfirst-utils on Glama](https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter)
 - **Design Custom Tool Schemas Visually (100% Browser-Local):** [MCP Tool JSON Schema Builder & Config Linter](https://wei1212wei.github.io/mcp-schema-builder/)
 - **Companion AI Coding Starter Kit:** [claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit)
-- **All 27 Free Zero-Backend Dev Tools:** https://wei1212wei.github.io/
+- **All 30 Free Zero-Backend Dev Tools:** https://wei1212wei.github.io/
 
 ---
 
@@ -15,6 +17,16 @@ A working, production-clean **Model Context Protocol (MCP)** stdio server writte
 1. **Never corrupt `stdout` JSON-RPC framing:** Every diagnostic log goes strictly to `stderr` (`console.error`), keeping `stdout` 100% clean newline-delimited JSON-RPC 2.0.
 2. **Zero `npx` / Windows path headaches:** Runs directly via `node /absolute/path/to/src/server.mjs` with zero external packages to download or fail behind proxies.
 3. **Structured tool errors instead of crashes:** Invalid arguments return MCP `isError: true` payloads cleanly so the host client (Claude / Cursor) recovers automatically.
+
+---
+
+## Try Online on Glama
+
+[![localfirst-utils MCP server](https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter/badges/card.svg)](https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter)
+
+View the [localfirst-utils listing on Glama](https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter) to:
+- Browse the server's tools (`redact_secrets`, `estimate_tokens`) and check its Tool Definition Quality Score (TDQS).
+- Test the server online before installing using [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ---
 
