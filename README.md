@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/wei1212wei/mcp-server-minimal-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/wei1212wei/mcp-server-minimal-starter/actions/workflows/ci.yml)
 [![localfirst-utils MCP server](https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter/badges/score.svg)](https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wei1212wei-mcp-server-minimal-starter-d91bc40a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wei1212wei-mcp-server-minimal-starter-d91bc40a)
+
 
 A working, production-clean **Model Context Protocol (MCP)** stdio server written in pure Node.js (`0` runtime dependencies, `0` build steps, `0` `npm install` needed) — plus a real end-to-end child-process stdio test suite and copy-paste configs for **Claude Code**, **Claude Desktop**, and **Cursor**.
 
